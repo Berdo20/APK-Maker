@@ -35,6 +35,7 @@ jobs:
       - name: Setup Capacitor Android
         run: |
           npx cap add android
+          npx cap init "APK Maker" "com.berdo.apkmaker899" --web-dir=dist
           npx cap sync android
 
       - name: Build APK
